@@ -1,0 +1,11 @@
+input[type="date"] {
+    background-color: #fdfdfd;
+    border: 1px solid #dee2e6;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+input[type="date"]:focus {
+    border-color: #28a745;
+    box-shadow: 0 0 5px rgba(40, 167, 69, 0.2);
+}
